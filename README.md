@@ -1,4 +1,4 @@
-# 📊 DataImpact · Observatorio del Subsidio de Discapacidad
+#  DataImpact · Observatorio del Subsidio de Discapacidad
 
 Aplicación web en **Streamlit** que consume en vivo la **API pública de datos.gob.cl**, limpia los datos con
 **Pandas/NumPy** y los presenta con **Plotly** y **Seaborn** para apoyar la toma de decisiones sobre el
