@@ -58,7 +58,7 @@ def cargar_mes(resource_id, anio, mes):
     return df, reporte, origen, df_crudo
 
 
-st.title("📊 DataImpact · Observatorio del Subsidio de Discapacidad")
+st.title(" DataImpact · Observatorio del Subsidio de Discapacidad")
 st.caption("Niñas, niños y adolescentes en situación de discapacidad que reciben el subsidio del "
            "Instituto de Previsión Social (IPS), por comuna · Fuente: API de datos.gob.cl")
 
